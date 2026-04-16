@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+      <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    
+    <style>
+    
+    a 
+    {
+      text-decoration:none;
+    }
+    
+    </style>
+    
+    </head>
+    
+    <body background="images/banner3.jpg" style="width:100%;">
+    
+      <nav class="navbar navbar-inverse">
+        <div class="container-fluid">
+          <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>                        
+            </button>
+            <img src="images/logo (2).png" height="70px" width="100px">
+          </div>
+          <div class="collapse navbar-collapse" id="myNavbar">
+            <ul class="nav navbar-nav">
+              <li class="active"><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="doctors.html">Doctors</a></li>
+              <li><a href="appointment.html">Appointment</a></li>
+              <li><a href="faq.html">Faq</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              </li>
+              
+            </ul>
+            <ul class="nav navbar-nav navbar-right">
+              <li><a href="login_page.html"><span class="glyphicon glyphicon-log-in"></span> Login</a></li>
+              <li><a href="#" data-toggle="modal" data-target="#myModal">Sign Up</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    
+    <table style="width:100%">
+    
+    <tr>
+    <td>
+    <p><b>Monday - Friday 08:00-19:00</b></p>
+    <p>Saturday and Sunday - CLOSED</p>
+    </td>
+    
+    <td>
+    <p><b>+91 9911 2336 11</b></p>
+    Office@medicare.com
+    </td>
+    
+    <td>
+    <p><b>27th Avenue</b></p>
+    <p>Mumbai, W2 3XE</p>
+    </td>
+    
+    </tr>
+
+</tr>
+
+
+<tr>
+
+</tr>
+
+</table>
+
+ <br><br>   
+<center>
+    <h1 style="text-decoration-line: underline; font-weight: bold;" >Login Page</h1><br>
+    <div class="form">
+ <form>
+    Username: <input type="text" name="Username" placeholder="please enter valid username" required>
+    <br><br>
+    Password: <input type="password" name="password" placeholder="please enter valid password" required pattern="[A-Za-z]{5}">
+    <br><br>
+ </form>
+</div>
+ &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;
+ 
+ <!--<button class="btn1" >Login</button> &nbsp; &nbsp;
+ <button class="btn2">Cancel</button><br>-->
+
+ <a href="index.html" class="btn btn-success" role="button">Login</a>
+ <a href="#" class="btn btn-danger" role="button">Cancel</a>
+ 
+
+ </center> 
+  
+ <table>
+    <tr style="background:#0cb8b6;">
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+        <td colspan="8" align="center" style="padding:16px; width:1500px;">
+        
+        </td>
+        </tr>
+
+</table>
+
+<div class="container">
+
+  <!-- Trigger the modal with a button -->
+ 
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+         
+          <button type="button" class="close" data-dismiss="modal"> &times;</button>
+          <h4 class="modal-title">Sign Up</h4>
+        </div>
+        <div class="modal-body">
+          
+            <form action="/action_page.php" style="border:1px solid #ccc">
+                <div class="container">
+                 
+                  <p>Please fill in this form to create an account.</p>
+                  
+              
+                  <label for="email"><b>Email</b></label>
+                  <input type="email" placeholder="Enter Email" name="email" required><br><br>
+              
+                  <label for="psw"><b>Password</b></label>
+                  <input type="password" placeholder="Enter Password" name="psw" required><br><br>
+              
+                  <label for="psw-repeat"><b>Repeat Password</b></label>
+                  <input type="password" placeholder="Repeat Password" name="psw-repeat" required><br>
+                  
+                  <label>
+                    <input type="checkbox" checked="checked" name="remember" style="margin-bottom:15px"> Remember me
+                  </label>
+                  
+                  <p>By creating an account you agree to our <a href="#" style="color:dodgerblue">Terms & Privacy</a>.</p>
+              
+                  <div class="clearfix">
+                    <button type="button" class="cancelbtn">Cancel</button>
+                    <button type="submit" class="signupbtn">Sign Up</button>
+                  </div>
+                </div>
+              </form>
+
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+</div>
+
+</body>
+</html>
